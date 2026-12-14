@@ -24,7 +24,7 @@ Open `index.html` in a text editor. Each part of the page is a `<section>` with 
 
 ## Replace the photo
 
-1. Save the new photo as `assets/photo.jpg`, square, about 480 × 480 pixels.
+1. Save the new photo as `assets/photo.jpg`, square, about 600 × 600 pixels.
 2. Remove location and camera data before committing it. On a Mac, Preview's **Tools > Show Inspector** shows it; the safest way is to export a copy (File > Export, JPEG), which drops most of it, and then check again in the Inspector.
 3. Keep the `alt="Claire Dekker"` text in `index.html`.
 
