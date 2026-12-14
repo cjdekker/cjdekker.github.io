@@ -132,8 +132,8 @@ a:focus-visible {
 }
 
 .intro img {
-  width: 10rem;
-  height: 12.5rem;
+  width: 11rem;
+  height: 11rem;
   object-fit: cover;
   border-radius: 12px;
   border: 1px solid var(--line);
