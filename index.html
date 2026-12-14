@@ -13,21 +13,41 @@
 <body>
   <a class="skip" href="#main">Skip to main content</a>
 
-  <main id="main" class="wrap">
-    <header class="intro">
-      <img src="assets/photo.jpg" width="476" height="476" alt="Claire Dekker">
-      <div>
+  <nav class="site-nav" aria-label="Sections">
+    <ul class="wide">
+      <li><a href="#about">About</a></li>
+      <li><a href="#policy">Policy work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#presentations">Presentations</a></li>
+      <li><a href="#in-progress">Research</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <header class="intro wide" id="about">
+      <div class="intro-side">
+        <img src="assets/photo.jpg" width="476" height="476" alt="Claire Dekker">
+        <p class="buttons"><a class="button" href="cv.pdf">CV (PDF)</a> <a class="button" href="mailto:cdekker@binghamton.edu">Email</a></p>
+        <ul class="links" aria-label="Profiles">
+          <li><a href="https://orcid.org/0009-0008-2599-911X">ORCID</a></li>
+          <li><a href="https://www.linkedin.com/in/claire-d-21082b151/">LinkedIn</a></li>
+          <li><a href="https://github.com/cjdekker">GitHub</a></li>
+          <!-- <li><a href="TODO">Google Scholar</a></li> -->
+          <!-- <li><a href="TODO">Bluesky</a></li> -->
+          <!-- <li><a href="TODO">X</a></li> -->
+        </ul>
+      </div>
+      <div class="intro-text">
         <h1>Claire Dekker</h1>
         <p class="role">PhD student, School of Computing, State University of New York at Binghamton</p>
+        <p>I study how AI search tools and chatbots, including Google’s AI Overviews, ChatGPT, Claude, Gemini, and Grok, answer questions about elections and politics. I look at how their answers differ across languages and countries, and what that means for public information and technology policy. My methods are algorithm audits and computational social science.</p>
+        <p>I am advised by <a href="https://www.kaichengyang.me/">Kai-Cheng Yang</a>. Contact: <a href="mailto:cdekker@binghamton.edu">cdekker@binghamton.edu</a></p>
       </div>
     </header>
 
-    <section aria-labelledby="about">
-      <h2 id="about">About</h2>
-      <p>I study how AI search tools and chatbots, including Google’s AI Overviews, ChatGPT, Claude, Gemini, and Grok, answer questions about elections and politics. I look at how their answers differ across languages and countries, and what that means for public information and technology policy. My methods are algorithm audits and computational social science.</p>
-      <p>I am advised by <a href="https://www.kaichengyang.me/">Kai-Cheng Yang</a>.</p>
-    </section>
-
+    <div class="wide sections">
     <section aria-labelledby="policy">
       <h2 id="policy">Policy work</h2>
       <ul class="entries">
@@ -99,27 +119,11 @@
       </ul>
     </section>
 
-    <section aria-labelledby="cv">
-      <h2 id="cv">CV</h2>
-      <p><a href="cv.pdf">Download my CV (PDF)</a></p>
-    </section>
-
-    <section aria-labelledby="contact">
-      <h2 id="contact">Contact</h2>
-      <p><a href="mailto:cdekker@binghamton.edu">cdekker@binghamton.edu</a></p>
-      <ul class="links">
-        <li><a href="https://github.com/cjdekker">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/claire-d-21082b151/">LinkedIn</a></li>
-        <li><a href="https://orcid.org/0009-0008-2599-911X">ORCID</a></li>
-        <!-- <li><a href="TODO">Google Scholar</a></li> -->
-        <!-- <li><a href="TODO">Bluesky</a></li> -->
-        <!-- <li><a href="TODO">X</a></li> -->
-      </ul>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="wide">
       <p>No cookies, analytics, or trackers. Last updated: <time datetime="2026-12-14">December 14, 2026</time></p>
     </div>
   </footer>

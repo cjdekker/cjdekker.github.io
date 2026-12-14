@@ -45,7 +45,6 @@ body {
   color: var(--ink);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
-  border-top: 5px solid var(--accent);
 }
 
 /* Layout */
@@ -121,28 +120,113 @@ a:focus-visible {
   left: 0.5rem;
 }
 
-/* Header: photo beside name and title; stacked on phones */
+/* Menu bar across the top, in the accent colour */
 
-.intro {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1.25rem 1.75rem;
-  padding-top: 2.5rem;
+.wide {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
 }
 
-.intro img {
-  width: 11rem;
-  height: 11rem;
+.site-nav {
+  background: #1c5cab;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.75rem;
+  list-style: none;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.site-nav li {
+  margin: 0;
+}
+
+.site-nav a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-nav a:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* Header: round photo with buttons and links under it, name and bio beside it.
+   Stacked on phones. */
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem 3rem;
+  padding-top: 2.5rem;
+  padding-bottom: 1rem;
+}
+
+@media (min-width: 44rem) {
+  .intro {
+    grid-template-columns: 15rem 1fr;
+    align-items: start;
+  }
+}
+
+.intro-side {
+  text-align: center;
+}
+
+.intro-side img {
+  width: 12rem;
+  height: 12rem;
   object-fit: cover;
-  border-radius: 12px;
-  border: 1px solid var(--line);
+  border-radius: 50%;
   background: var(--surface);
+}
+
+.intro-text h1 {
+  margin-top: 0.5rem;
 }
 
 .intro .role {
   color: var(--ink2);
-  margin: 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0.75rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--link);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--link);
+  color: var(--surface);
+}
+
+/* Sections below the header: same width as the header, lines kept readable */
+
+.sections > section > * {
+  max-width: 48rem;
 }
 
 /* Lists of work: one entry per item, no bullets */
@@ -171,7 +255,9 @@ a:focus-visible {
 .links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.5rem;
+  justify-content: center;
+  gap: 0.25rem 1.25rem;
+  font-size: 0.9rem;
   list-style: none;
   padding: 0;
 }
