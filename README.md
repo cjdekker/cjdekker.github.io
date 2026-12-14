@@ -9,10 +9,10 @@ GitHub Pages serves the `main` branch at https://cjdekker.github.io/. Anything p
 From this folder:
 
 ```
-python3 -m http.server 8001
+python3 -m http.server 8002
 ```
 
-Then open http://localhost:8001/ in a browser. Stop with Control + C.
+Then open http://localhost:8002/ in a browser. Stop with Control + C.
 
 ## Edit the page
 
